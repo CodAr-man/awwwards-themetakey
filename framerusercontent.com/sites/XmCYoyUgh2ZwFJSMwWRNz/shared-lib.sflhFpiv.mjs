@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.CGZLQQ81.mjs";function t(e,t){return{description:`Unlocking the potential of the Metaverse, AR and Gamification.`,favicon:`https://framerusercontent.com/assets/pFUFZwe6PvRryImtIfqE4jSrR4.png`,robots:`max-image-preview:large`,socialImage:`https://framerusercontent.com/assets/C3P1RYrel9x9QMPgYGdYf3jM0.png`,title:`Metakey`}}var n=e((()=>{}));export{t as n,n as t};
+//# sourceMappingURL=shared-lib.sflhFpiv.mjs.map
